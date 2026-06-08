@@ -1,0 +1,626 @@
+[
+  {
+    "id": "acrobat",
+    "team": "townsfolk"
+  },
+  {
+    "id": "alchemist",
+    "team": "townsfolk"
+  },
+  {
+    "id": "alhadikhia",
+    "team": "demon"
+  },
+  {
+    "id": "alsaahir",
+    "team": "townsfolk"
+  },
+  {
+    "id": "amnesiac",
+    "team": "townsfolk"
+  },
+  {
+    "id": "apprentice",
+    "team": "traveler"
+  },
+  {
+    "id": "artist",
+    "team": "townsfolk"
+  },
+  {
+    "id": "assassin",
+    "team": "minion"
+  },
+  {
+    "id": "atheist",
+    "team": "townsfolk"
+  },
+  {
+    "id": "balloonist",
+    "team": "townsfolk"
+  },
+  {
+    "id": "banshee",
+    "team": "townsfolk"
+  },
+  {
+    "id": "barber",
+    "team": "outsider"
+  },
+  {
+    "id": "barista",
+    "team": "traveler"
+  },
+  {
+    "id": "baron",
+    "team": "minion"
+  },
+  {
+    "id": "beggar",
+    "team": "traveler"
+  },
+  {
+    "id": "bishop",
+    "team": "traveler"
+  },
+  {
+    "id": "boffin",
+    "team": "minion"
+  },
+  {
+    "id": "bonecollector",
+    "team": "traveler"
+  },
+  {
+    "id": "boomdandy",
+    "team": "minion"
+  },
+  {
+    "id": "bountyhunter",
+    "team": "townsfolk"
+  },
+  {
+    "id": "bureaucrat",
+    "team": "traveler"
+  },
+  {
+    "id": "butcher",
+    "team": "traveler"
+  },
+  {
+    "id": "butler",
+    "team": "outsider"
+  },
+  {
+    "id": "cannibal",
+    "team": "townsfolk"
+  },
+  {
+    "id": "cerenovus",
+    "team": "minion"
+  },
+  {
+    "id": "chambermaid",
+    "team": "townsfolk"
+  },
+  {
+    "id": "chef",
+    "team": "townsfolk"
+  },
+  {
+    "id": "choirboy",
+    "team": "townsfolk"
+  },
+  {
+    "id": "clockmaker",
+    "team": "townsfolk"
+  },
+  {
+    "id": "courtier",
+    "team": "townsfolk"
+  },
+  {
+    "id": "cultleader",
+    "team": "townsfolk"
+  },
+  {
+    "id": "damsel",
+    "team": "outsider"
+  },
+  {
+    "id": "deviant",
+    "team": "traveler"
+  },
+  {
+    "id": "devilsadvocate",
+    "team": "minion"
+  },
+  {
+    "id": "dreamer",
+    "team": "townsfolk"
+  },
+  {
+    "id": "drunk",
+    "team": "outsider"
+  },
+  {
+    "id": "empath",
+    "team": "townsfolk"
+  },
+  {
+    "id": "engineer",
+    "team": "townsfolk"
+  },
+  {
+    "id": "eviltwin",
+    "team": "minion"
+  },
+  {
+    "id": "exorcist",
+    "team": "townsfolk"
+  },
+  {
+    "id": "fanggu",
+    "team": "demon"
+  },
+  {
+    "id": "farmer",
+    "team": "townsfolk"
+  },
+  {
+    "id": "fearmonger",
+    "team": "minion"
+  },
+  {
+    "id": "fisherman",
+    "team": "townsfolk"
+  },
+  {
+    "id": "flowergirl",
+    "team": "townsfolk"
+  },
+  {
+    "id": "fool",
+    "team": "townsfolk"
+  },
+  {
+    "id": "fortuneteller",
+    "team": "townsfolk"
+  },
+  {
+    "id": "gambler",
+    "team": "townsfolk"
+  },
+  {
+    "id": "gangster",
+    "team": "traveler"
+  },
+  {
+    "id": "general",
+    "team": "townsfolk"
+  },
+  {
+    "id": "gnome",
+    "team": "traveler"
+  },
+  {
+    "id": "goblin",
+    "team": "minion"
+  },
+  {
+    "id": "godfather",
+    "team": "minion"
+  },
+  {
+    "id": "golem",
+    "team": "outsider"
+  },
+  {
+    "id": "goon",
+    "team": "outsider"
+  },
+  {
+    "id": "gossip",
+    "team": "townsfolk"
+  },
+  {
+    "id": "grandmother",
+    "team": "townsfolk"
+  },
+  {
+    "id": "gunslinger",
+    "team": "traveler"
+  },
+  {
+    "id": "harlot",
+    "team": "traveler"
+  },
+  {
+    "id": "harpy",
+    "team": "minion"
+  },
+  {
+    "id": "hatter",
+    "team": "outsider"
+  },
+  {
+    "id": "heretic",
+    "team": "outsider"
+  },
+  {
+    "id": "highpriestess",
+    "team": "townsfolk"
+  },
+  {
+    "id": "huntsman",
+    "team": "townsfolk"
+  },
+  {
+    "id": "imp",
+    "team": "demon"
+  },
+  {
+    "id": "innkeeper",
+    "team": "townsfolk"
+  },
+  {
+    "id": "investigator",
+    "team": "townsfolk"
+  },
+  {
+    "id": "judge",
+    "team": "traveler"
+  },
+  {
+    "id": "juggler",
+    "team": "townsfolk"
+  },
+  {
+    "id": "kazali",
+    "team": "demon"
+  },
+  {
+    "id": "king",
+    "team": "townsfolk"
+  },
+  {
+    "id": "klutz",
+    "team": "outsider"
+  },
+  {
+    "id": "knight",
+    "team": "townsfolk"
+  },
+  {
+    "id": "legion",
+    "team": "demon"
+  },
+  {
+    "id": "leviathan",
+    "team": "demon"
+  },
+  {
+    "id": "librarian",
+    "team": "townsfolk"
+  },
+  {
+    "id": "lilmonsta",
+    "team": "demon"
+  },
+  {
+    "id": "lleech",
+    "team": "demon"
+  },
+  {
+    "id": "lordoftyphon",
+    "team": "demon"
+  },
+  {
+    "id": "lunatic",
+    "team": "outsider"
+  },
+  {
+    "id": "lycanthrope",
+    "team": "townsfolk"
+  },
+  {
+    "id": "magician",
+    "team": "townsfolk"
+  },
+  {
+    "id": "marionette",
+    "team": "minion"
+  },
+  {
+    "id": "mastermind",
+    "team": "minion"
+  },
+  {
+    "id": "mathematician",
+    "team": "townsfolk"
+  },
+  {
+    "id": "matron",
+    "team": "traveler"
+  },
+  {
+    "id": "mayor",
+    "team": "townsfolk"
+  },
+  {
+    "id": "mezepheles",
+    "team": "minion"
+  },
+  {
+    "id": "minstrel",
+    "team": "townsfolk"
+  },
+  {
+    "id": "monk",
+    "team": "townsfolk"
+  },
+  {
+    "id": "moonchild",
+    "team": "outsider"
+  },
+  {
+    "id": "mutant",
+    "team": "outsider"
+  },
+  {
+    "id": "nightwatchman",
+    "team": "townsfolk"
+  },
+  {
+    "id": "noble",
+    "team": "townsfolk"
+  },
+  {
+    "id": "nodashii",
+    "team": "demon"
+  },
+  {
+    "id": "ogre",
+    "team": "outsider"
+  },
+  {
+    "id": "ojo",
+    "team": "demon"
+  },
+  {
+    "id": "oracle",
+    "team": "townsfolk"
+  },
+  {
+    "id": "organgrinder",
+    "team": "minion"
+  },
+  {
+    "id": "pacifist",
+    "team": "townsfolk"
+  },
+  {
+    "id": "philosopher",
+    "team": "townsfolk"
+  },
+  {
+    "id": "pithag",
+    "team": "minion"
+  },
+  {
+    "id": "pixie",
+    "team": "townsfolk"
+  },
+  {
+    "id": "plaguedoctor",
+    "team": "outsider"
+  },
+  {
+    "id": "po",
+    "team": "demon"
+  },
+  {
+    "id": "poisoner",
+    "team": "minion"
+  },
+  {
+    "id": "politician",
+    "team": "outsider"
+  },
+  {
+    "id": "poppygrower",
+    "team": "townsfolk"
+  },
+  {
+    "id": "preacher",
+    "team": "townsfolk"
+  },
+  {
+    "id": "professor",
+    "team": "townsfolk"
+  },
+  {
+    "id": "psychopath",
+    "team": "minion"
+  },
+  {
+    "id": "pukka",
+    "team": "demon"
+  },
+  {
+    "id": "puzzlemaster",
+    "team": "outsider"
+  },
+  {
+    "id": "ravenkeeper",
+    "team": "townsfolk"
+  },
+  {
+    "id": "recluse",
+    "team": "outsider"
+  },
+  {
+    "id": "riot",
+    "team": "demon"
+  },
+  {
+    "id": "sage",
+    "team": "townsfolk"
+  },
+  {
+    "id": "sailor",
+    "team": "townsfolk"
+  },
+  {
+    "id": "saint",
+    "team": "outsider"
+  },
+  {
+    "id": "savant",
+    "team": "townsfolk"
+  },
+  {
+    "id": "scapegoat",
+    "team": "traveler"
+  },
+  {
+    "id": "scarletwoman",
+    "team": "minion"
+  },
+  {
+    "id": "seamstress",
+    "team": "townsfolk"
+  },
+  {
+    "id": "shabaloth",
+    "team": "demon"
+  },
+  {
+    "id": "shugenja",
+    "team": "townsfolk"
+  },
+  {
+    "id": "slayer",
+    "team": "townsfolk"
+  },
+  {
+    "id": "snakecharmer",
+    "team": "townsfolk"
+  },
+  {
+    "id": "snitch",
+    "team": "outsider"
+  },
+  {
+    "id": "soldier",
+    "team": "townsfolk"
+  },
+  {
+    "id": "spy",
+    "team": "minion"
+  },
+  {
+    "id": "steward",
+    "team": "townsfolk"
+  },
+  {
+    "id": "summoner",
+    "team": "minion"
+  },
+  {
+    "id": "sweetheart",
+    "team": "outsider"
+  },
+  {
+    "id": "tealady",
+    "team": "townsfolk"
+  },
+  {
+    "id": "thief",
+    "team": "traveler"
+  },
+  {
+    "id": "tinker",
+    "team": "outsider"
+  },
+  {
+    "id": "towncrier",
+    "team": "townsfolk"
+  },
+  {
+    "id": "undertaker",
+    "team": "townsfolk"
+  },
+  {
+    "id": "vigormortis",
+    "team": "demon"
+  },
+  {
+    "id": "villageidiot",
+    "team": "townsfolk"
+  },
+  {
+    "id": "virgin",
+    "team": "townsfolk"
+  },
+  {
+    "id": "vizier",
+    "team": "minion"
+  },
+  {
+    "id": "vortox",
+    "team": "demon"
+  },
+  {
+    "id": "voudon",
+    "team": "traveler"
+  },
+  {
+    "id": "washerwoman",
+    "team": "townsfolk"
+  },
+  {
+    "id": "widow",
+    "team": "minion"
+  },
+  {
+    "id": "witch",
+    "team": "minion"
+  },
+  {
+    "id": "wizard",
+    "team": "minion"
+  },
+  {
+    "id": "xaan",
+    "team": "minion"
+  },
+  {
+    "id": "yaggababble",
+    "team": "demon"
+  },
+  {
+    "id": "zealot",
+    "team": "outsider"
+  },
+  {
+    "id": "zombuul",
+    "team": "demon"
+  },
+  {
+    "id": "princess",
+    "team": "townsfolk"
+  },
+  {
+    "id": "wraith",
+    "team": "minion"
+  },
+  {
+    "id": "cacklejack",
+    "team": "traveler"
+  },
+  {
+    "id": "hermit",
+    "team": "outsider"
+  }
+]
